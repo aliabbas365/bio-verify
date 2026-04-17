@@ -1,0 +1,3599 @@
+{
+  "mode": "production",
+  "source": "/home/ali/bio-verify/uploads/my_video.mp4",
+  "overall_decision": "Real",
+  "confidence_score": 75.3,
+  "real_ratio": 1.0,
+  "average_confidence": 0.45192024539877335,
+  "total_records": 163,
+  "real_count": 163,
+  "ai_count": 0,
+  "records": [
+    {
+      "time_sec": 5,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 50.0,
+          "quality": 0.154
+        },
+        "left": {
+          "bpm": 70.0,
+          "quality": 0.224
+        },
+        "right": {
+          "bpm": 80.0,
+          "quality": 0.186
+        }
+      }
+    },
+    {
+      "time_sec": 6,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5975,
+      "consensus_bpm": 74.17656717708562,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.166
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.249
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.149
+        }
+      }
+    },
+    {
+      "time_sec": 6,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5409,
+      "consensus_bpm": 74.17656717708562,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.186
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.243
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.127
+        }
+      }
+    },
+    {
+      "time_sec": 6,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5903,
+      "consensus_bpm": 74.17656717708562,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.15
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.243
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.151
+        }
+      }
+    },
+    {
+      "time_sec": 7,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 118.68,
+          "quality": 0.133
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.224
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.139
+        }
+      }
+    },
+    {
+      "time_sec": 7,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5074,
+      "consensus_bpm": 74.17656717708562,
+      "rois": {
+        "forehead": {
+          "bpm": 118.68,
+          "quality": 0.13
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.217
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.135
+        }
+      }
+    },
+    {
+      "time_sec": 7,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.25,
+      "consensus_bpm": 69.23146269861324,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.159
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.213
+        },
+        "right": {
+          "bpm": 49.45,
+          "quality": 0.142
+        }
+      }
+    },
+    {
+      "time_sec": 8,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5708,
+      "consensus_bpm": 64.28635822014087,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.155
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.203
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.182
+        }
+      }
+    },
+    {
+      "time_sec": 8,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.133
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.217
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.178
+        }
+      }
+    },
+    {
+      "time_sec": 8,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6301,
+      "consensus_bpm": 64.28635822014087,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.138
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.237
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.177
+        }
+      }
+    },
+    {
+      "time_sec": 9,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6314,
+      "consensus_bpm": 64.28635822014085,
+      "rois": {
+        "forehead": {
+          "bpm": 118.68,
+          "quality": 0.13
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.245
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.17
+        }
+      }
+    },
+    {
+      "time_sec": 9,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5787,
+      "consensus_bpm": 64.28635822014087,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.126
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.224
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.165
+        }
+      }
+    },
+    {
+      "time_sec": 9,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.542,
+      "consensus_bpm": 64.28635822014087,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.112
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.204
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.166
+        }
+      }
+    },
+    {
+      "time_sec": 10,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.595,
+      "consensus_bpm": 64.28635822014087,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.129
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.196
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.2
+        }
+      }
+    },
+    {
+      "time_sec": 10,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5866,
+      "consensus_bpm": 64.2863582201409,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.131
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.201
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.191
+        }
+      }
+    },
+    {
+      "time_sec": 10,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5512,
+      "consensus_bpm": 64.28635822014087,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.142
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.19
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.185
+        }
+      }
+    },
+    {
+      "time_sec": 11,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5628,
+      "consensus_bpm": 64.28635822014087,
+      "rois": {
+        "forehead": {
+          "bpm": 108.79,
+          "quality": 0.136
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.196
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.185
+        }
+      }
+    },
+    {
+      "time_sec": 11,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 108.79,
+          "quality": 0.162
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.16
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.174
+        }
+      }
+    },
+    {
+      "time_sec": 11,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5444,
+      "consensus_bpm": 89.01188061250274,
+      "rois": {
+        "forehead": {
+          "bpm": 108.79,
+          "quality": 0.187
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.129
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.143
+        }
+      }
+    },
+    {
+      "time_sec": 12,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.165
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.133
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.141
+        }
+      }
+    },
+    {
+      "time_sec": 12,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.217,
+      "consensus_bpm": 79.12167165555799,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.126
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.143
+        },
+        "right": {
+          "bpm": 49.45,
+          "quality": 0.134
+        }
+      }
+    },
+    {
+      "time_sec": 12,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 128.57,
+          "quality": 0.118
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.122
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.153
+        }
+      }
+    },
+    {
+      "time_sec": 13,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.25,
+      "consensus_bpm": 89.01188061250274,
+      "rois": {
+        "forehead": {
+          "bpm": 128.57,
+          "quality": 0.106
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.117
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.153
+        }
+      }
+    },
+    {
+      "time_sec": 13,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.125
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.124
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.157
+        }
+      }
+    },
+    {
+      "time_sec": 13,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.3943,
+      "consensus_bpm": 103.84719404791987,
+      "rois": {
+        "forehead": {
+          "bpm": 108.79,
+          "quality": 0.132
+        },
+        "left": {
+          "bpm": 98.9,
+          "quality": 0.174
+        },
+        "right": {
+          "bpm": 108.79,
+          "quality": 0.122
+        }
+      }
+    },
+    {
+      "time_sec": 14,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.158
+        },
+        "left": {
+          "bpm": 98.9,
+          "quality": 0.133
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.174
+        }
+      }
+    },
+    {
+      "time_sec": 14,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.16
+        },
+        "left": {
+          "bpm": 108.79,
+          "quality": 0.155
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.18
+        }
+      }
+    },
+    {
+      "time_sec": 14,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.134
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.135
+        },
+        "right": {
+          "bpm": 108.79,
+          "quality": 0.185
+        }
+      }
+    },
+    {
+      "time_sec": 15,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.7372,
+      "consensus_bpm": 69.23146269861324,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.163
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.152
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.217
+        }
+      }
+    },
+    {
+      "time_sec": 15,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4785,
+      "consensus_bpm": 74.17656717708562,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.169
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.158
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.18
+        }
+      }
+    },
+    {
+      "time_sec": 15,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.187
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.18
+        },
+        "right": {
+          "bpm": 118.68,
+          "quality": 0.143
+        }
+      }
+    },
+    {
+      "time_sec": 16,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.194
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.205
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.157
+        }
+      }
+    },
+    {
+      "time_sec": 16,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.159
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.186
+        },
+        "right": {
+          "bpm": 118.68,
+          "quality": 0.145
+        }
+      }
+    },
+    {
+      "time_sec": 16,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4622,
+      "consensus_bpm": 84.06677613403035,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.14
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.193
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.137
+        }
+      }
+    },
+    {
+      "time_sec": 17,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6627,
+      "consensus_bpm": 79.12167165555799,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.169
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.179
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.152
+        }
+      }
+    },
+    {
+      "time_sec": 17,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6729,
+      "consensus_bpm": 79.12167165555803,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.152
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.185
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.152
+        }
+      }
+    },
+    {
+      "time_sec": 17,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6935,
+      "consensus_bpm": 79.12167165555798,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.153
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.193
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.154
+        }
+      }
+    },
+    {
+      "time_sec": 18,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4845,
+      "consensus_bpm": 84.06677613403036,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.149
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.189
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.152
+        }
+      }
+    },
+    {
+      "time_sec": 18,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4666,
+      "consensus_bpm": 84.06677613403035,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.178
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.181
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.151
+        }
+      }
+    },
+    {
+      "time_sec": 18,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5089,
+      "consensus_bpm": 84.06677613403036,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.156
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.193
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.16
+        }
+      }
+    },
+    {
+      "time_sec": 19,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5075,
+      "consensus_bpm": 84.06677613403036,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.158
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.192
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.16
+        }
+      }
+    },
+    {
+      "time_sec": 19,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4367,
+      "consensus_bpm": 84.06677613403035,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.154
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.178
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.14
+        }
+      }
+    },
+    {
+      "time_sec": 19,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.609,
+      "consensus_bpm": 79.12167165555799,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.177
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.164
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.14
+        }
+      }
+    },
+    {
+      "time_sec": 20,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.181
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.163
+        },
+        "right": {
+          "bpm": 98.9,
+          "quality": 0.13
+        }
+      }
+    },
+    {
+      "time_sec": 20,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.181
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.136
+        },
+        "right": {
+          "bpm": 98.9,
+          "quality": 0.159
+        }
+      }
+    },
+    {
+      "time_sec": 20,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.172
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.174
+        },
+        "right": {
+          "bpm": 98.9,
+          "quality": 0.182
+        }
+      }
+    },
+    {
+      "time_sec": 21,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 128.57,
+          "quality": 0.17
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.177
+        },
+        "right": {
+          "bpm": 98.9,
+          "quality": 0.156
+        }
+      }
+    },
+    {
+      "time_sec": 21,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 128.57,
+          "quality": 0.171
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.188
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.148
+        }
+      }
+    },
+    {
+      "time_sec": 21,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.163
+        },
+        "left": {
+          "bpm": 98.9,
+          "quality": 0.125
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.16
+        }
+      }
+    },
+    {
+      "time_sec": 22,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5957,
+      "consensus_bpm": 79.12167165555798,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.145
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.152
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.146
+        }
+      }
+    },
+    {
+      "time_sec": 22,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5836,
+      "consensus_bpm": 79.12167165555798,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.174
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.155
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.136
+        }
+      }
+    },
+    {
+      "time_sec": 22,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.202
+        },
+        "left": {
+          "bpm": 98.9,
+          "quality": 0.164
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.14
+        }
+      }
+    },
+    {
+      "time_sec": 23,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.199
+        },
+        "left": {
+          "bpm": 98.9,
+          "quality": 0.152
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.159
+        }
+      }
+    },
+    {
+      "time_sec": 23,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.157
+        },
+        "left": {
+          "bpm": 98.9,
+          "quality": 0.18
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.162
+        }
+      }
+    },
+    {
+      "time_sec": 23,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5239,
+      "consensus_bpm": 93.95698509097515,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.212
+        },
+        "left": {
+          "bpm": 98.9,
+          "quality": 0.179
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.182
+        }
+      }
+    },
+    {
+      "time_sec": 24,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4929,
+      "consensus_bpm": 93.95698509097511,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.184
+        },
+        "left": {
+          "bpm": 98.9,
+          "quality": 0.185
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.161
+        }
+      }
+    },
+    {
+      "time_sec": 24,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5446,
+      "consensus_bpm": 93.95698509097515,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.176
+        },
+        "left": {
+          "bpm": 98.9,
+          "quality": 0.207
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.165
+        }
+      }
+    },
+    {
+      "time_sec": 24,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5777,
+      "consensus_bpm": 93.95698509097515,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.17
+        },
+        "left": {
+          "bpm": 98.9,
+          "quality": 0.214
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.173
+        }
+      }
+    },
+    {
+      "time_sec": 25,
+      "raw_status": "AI",
+      "smoothed_status": "Real",
+      "reason": "STRONG_CHEEK_CONTRADICTION",
+      "confidence": 0.75,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.201
+        },
+        "left": {
+          "bpm": 98.9,
+          "quality": 0.204
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.167
+        }
+      }
+    },
+    {
+      "time_sec": 25,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4702,
+      "consensus_bpm": 93.95698509097515,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.224
+        },
+        "left": {
+          "bpm": 98.9,
+          "quality": 0.192
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.142
+        }
+      }
+    },
+    {
+      "time_sec": 25,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.3855,
+      "consensus_bpm": 84.06677613403035,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.229
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.164
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.128
+        }
+      }
+    },
+    {
+      "time_sec": 26,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4388,
+      "consensus_bpm": 84.06677613403035,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.179
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.169
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.149
+        }
+      }
+    },
+    {
+      "time_sec": 26,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6344,
+      "consensus_bpm": 79.12167165555803,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.198
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.164
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.153
+        }
+      }
+    },
+    {
+      "time_sec": 26,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.624,
+      "consensus_bpm": 89.01188061250272,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.187
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.168
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.144
+        }
+      }
+    },
+    {
+      "time_sec": 27,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5491,
+      "consensus_bpm": 84.06677613403035,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.173
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.181
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.192
+        }
+      }
+    },
+    {
+      "time_sec": 27,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6319,
+      "consensus_bpm": 84.0667761340304,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.156
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.203
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.212
+        }
+      }
+    },
+    {
+      "time_sec": 27,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6117,
+      "consensus_bpm": 84.06677613403035,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.144
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.216
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.188
+        }
+      }
+    },
+    {
+      "time_sec": 28,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6046,
+      "consensus_bpm": 84.0667761340304,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.13
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.212
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.189
+        }
+      }
+    },
+    {
+      "time_sec": 28,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6199,
+      "consensus_bpm": 84.0667761340304,
+      "rois": {
+        "forehead": {
+          "bpm": 138.46,
+          "quality": 0.136
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.211
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.198
+        }
+      }
+    },
+    {
+      "time_sec": 28,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4937,
+      "consensus_bpm": 84.06677613403035,
+      "rois": {
+        "forehead": {
+          "bpm": 138.46,
+          "quality": 0.145
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.181
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.165
+        }
+      }
+    },
+    {
+      "time_sec": 29,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5586,
+      "consensus_bpm": 84.0667761340304,
+      "rois": {
+        "forehead": {
+          "bpm": 138.46,
+          "quality": 0.154
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.194
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.184
+        }
+      }
+    },
+    {
+      "time_sec": 29,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5651,
+      "consensus_bpm": 84.06677613403035,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.152
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.209
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.172
+        }
+      }
+    },
+    {
+      "time_sec": 29,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5555,
+      "consensus_bpm": 84.06677613403035,
+      "rois": {
+        "forehead": {
+          "bpm": 138.46,
+          "quality": 0.135
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.22
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.157
+        }
+      }
+    },
+    {
+      "time_sec": 30,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 138.46,
+          "quality": 0.131
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.133
+        },
+        "right": {
+          "bpm": 118.68,
+          "quality": 0.146
+        }
+      }
+    },
+    {
+      "time_sec": 30,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 138.46,
+          "quality": 0.125
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.165
+        },
+        "right": {
+          "bpm": 118.68,
+          "quality": 0.158
+        }
+      }
+    },
+    {
+      "time_sec": 30,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.7806,
+      "consensus_bpm": 89.01188061250272,
+      "rois": {
+        "forehead": {
+          "bpm": 89.01,
+          "quality": 0.125
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.22
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.17
+        }
+      }
+    },
+    {
+      "time_sec": 31,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.763,
+      "consensus_bpm": 89.01188061250278,
+      "rois": {
+        "forehead": {
+          "bpm": 138.46,
+          "quality": 0.155
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.202
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.18
+        }
+      }
+    },
+    {
+      "time_sec": 31,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.7558,
+      "consensus_bpm": 89.01188061250272,
+      "rois": {
+        "forehead": {
+          "bpm": 138.46,
+          "quality": 0.156
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.196
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.182
+        }
+      }
+    },
+    {
+      "time_sec": 31,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6668,
+      "consensus_bpm": 89.01188061250278,
+      "rois": {
+        "forehead": {
+          "bpm": 138.46,
+          "quality": 0.14
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.17
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.163
+        }
+      }
+    },
+    {
+      "time_sec": 32,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.142
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.149
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.177
+        }
+      }
+    },
+    {
+      "time_sec": 32,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6515,
+      "consensus_bpm": 89.01188061250272,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.122
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.145
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.181
+        }
+      }
+    },
+    {
+      "time_sec": 32,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6441,
+      "consensus_bpm": 89.01188061250272,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.147
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.133
+        },
+        "right": {
+          "bpm": 89.01,
+          "quality": 0.189
+        }
+      }
+    },
+    {
+      "time_sec": 33,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4227,
+      "consensus_bpm": 64.2863582201409,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.187
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.124
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.187
+        }
+      }
+    },
+    {
+      "time_sec": 33,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5393,
+      "consensus_bpm": 69.23146269861323,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.204
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.135
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.134
+        }
+      }
+    },
+    {
+      "time_sec": 33,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5739,
+      "consensus_bpm": 69.23146269861323,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.238
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.166
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.121
+        }
+      }
+    },
+    {
+      "time_sec": 34,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.1318,
+      "consensus_bpm": 79.12167165555803,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.211
+        },
+        "left": {
+          "bpm": 148.35,
+          "quality": 0.145
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.126
+        }
+      }
+    },
+    {
+      "time_sec": 34,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.2021,
+      "consensus_bpm": 79.12167165555798,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.209
+        },
+        "left": {
+          "bpm": 148.35,
+          "quality": 0.149
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.14
+        }
+      }
+    },
+    {
+      "time_sec": 34,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.169,
+      "consensus_bpm": 79.12167165555798,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.233
+        },
+        "left": {
+          "bpm": 148.35,
+          "quality": 0.137
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.134
+        }
+      }
+    },
+    {
+      "time_sec": 35,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.15
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.179
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.137
+        }
+      }
+    },
+    {
+      "time_sec": 35,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.205
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.213
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.141
+        }
+      }
+    },
+    {
+      "time_sec": 35,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.25,
+      "consensus_bpm": 59.34125374166848,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.2
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.178
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.118
+        }
+      }
+    },
+    {
+      "time_sec": 36,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4366,
+      "consensus_bpm": 64.2863582201409,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.191
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.186
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.131
+        }
+      }
+    },
+    {
+      "time_sec": 36,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6933,
+      "consensus_bpm": 59.341253741668524,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.185
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.211
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.135
+        }
+      }
+    },
+    {
+      "time_sec": 36,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6706,
+      "consensus_bpm": 59.34125374166848,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.189
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.201
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.135
+        }
+      }
+    },
+    {
+      "time_sec": 37,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4552,
+      "consensus_bpm": 64.28635822014083,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.18
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.175
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.151
+        }
+      }
+    },
+    {
+      "time_sec": 37,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.166
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.165
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.133
+        }
+      }
+    },
+    {
+      "time_sec": 37,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4248,
+      "consensus_bpm": 74.1765671770856,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.264
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.174
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.137
+        }
+      }
+    },
+    {
+      "time_sec": 38,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.3685,
+      "consensus_bpm": 74.17656717708556,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.2
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.15
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.133
+        }
+      }
+    },
+    {
+      "time_sec": 38,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.237
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.138
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.179
+        }
+      }
+    },
+    {
+      "time_sec": 38,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4158,
+      "consensus_bpm": 84.0667761340304,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.217
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.139
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.167
+        }
+      }
+    },
+    {
+      "time_sec": 39,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.195
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.133
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.176
+        }
+      }
+    },
+    {
+      "time_sec": 39,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.193
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.151
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.173
+        }
+      }
+    },
+    {
+      "time_sec": 39,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5315,
+      "consensus_bpm": 64.2863582201409,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.166
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.172
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.192
+        }
+      }
+    },
+    {
+      "time_sec": 40,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5298,
+      "consensus_bpm": 74.17656717708556,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.175
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.182
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.182
+        }
+      }
+    },
+    {
+      "time_sec": 40,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5282,
+      "consensus_bpm": 74.17656717708566,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.188
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.166
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.197
+        }
+      }
+    },
+    {
+      "time_sec": 40,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5168,
+      "consensus_bpm": 74.17656717708566,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.157
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.172
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.185
+        }
+      }
+    },
+    {
+      "time_sec": 41,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.204
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.189
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.159
+        }
+      }
+    },
+    {
+      "time_sec": 41,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4947,
+      "consensus_bpm": 84.0667761340304,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.191
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.195
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.151
+        }
+      }
+    },
+    {
+      "time_sec": 41,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6006,
+      "consensus_bpm": 79.12167165555803,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.197
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.158
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.142
+        }
+      }
+    },
+    {
+      "time_sec": 42,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.684,
+      "consensus_bpm": 79.12167165555793,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.192
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.181
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.161
+        }
+      }
+    },
+    {
+      "time_sec": 42,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6591,
+      "consensus_bpm": 79.12167165555803,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.179
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.174
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.156
+        }
+      }
+    },
+    {
+      "time_sec": 42,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.7921,
+      "consensus_bpm": 79.12167165555803,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.22
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.237
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.159
+        }
+      }
+    },
+    {
+      "time_sec": 43,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.7446,
+      "consensus_bpm": 79.12167165555803,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.211
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.219
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.153
+        }
+      }
+    },
+    {
+      "time_sec": 43,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.174
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.192
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.148
+        }
+      }
+    },
+    {
+      "time_sec": 43,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.168
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.211
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.15
+        }
+      }
+    },
+    {
+      "time_sec": 44,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.7228,
+      "consensus_bpm": 79.12167165555803,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.163
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.211
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.151
+        }
+      }
+    },
+    {
+      "time_sec": 44,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.634,
+      "consensus_bpm": 79.12167165555793,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.16
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.17
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.147
+        }
+      }
+    },
+    {
+      "time_sec": 44,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6018,
+      "consensus_bpm": 79.12167165555803,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.181
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.169
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.132
+        }
+      }
+    },
+    {
+      "time_sec": 45,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "NO_RELIABLE_CHEEK_SIGNAL",
+      "confidence": 0.05,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 108.79,
+          "quality": 0.162
+        },
+        "left": {
+          "bpm": 49.45,
+          "quality": 0.226
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.119
+        }
+      }
+    },
+    {
+      "time_sec": 45,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.1677,
+      "consensus_bpm": 118.6825074833369,
+      "rois": {
+        "forehead": {
+          "bpm": 108.79,
+          "quality": 0.17
+        },
+        "left": {
+          "bpm": 49.45,
+          "quality": 0.215
+        },
+        "right": {
+          "bpm": 118.68,
+          "quality": 0.134
+        }
+      }
+    },
+    {
+      "time_sec": 45,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.25,
+      "consensus_bpm": 69.23146269861329,
+      "rois": {
+        "forehead": {
+          "bpm": 108.79,
+          "quality": 0.172
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.175
+        },
+        "right": {
+          "bpm": 158.24,
+          "quality": 0.114
+        }
+      }
+    },
+    {
+      "time_sec": 46,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6225,
+      "consensus_bpm": 69.23146269861329,
+      "rois": {
+        "forehead": {
+          "bpm": 108.79,
+          "quality": 0.174
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.18
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.131
+        }
+      }
+    },
+    {
+      "time_sec": 46,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.25,
+      "consensus_bpm": 69.2314626986132,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.162
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.163
+        },
+        "right": {
+          "bpm": 98.9,
+          "quality": 0.12
+        }
+      }
+    },
+    {
+      "time_sec": 46,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.3763,
+      "consensus_bpm": 93.95698509097515,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.146
+        },
+        "left": {
+          "bpm": 89.01,
+          "quality": 0.163
+        },
+        "right": {
+          "bpm": 98.9,
+          "quality": 0.124
+        }
+      }
+    },
+    {
+      "time_sec": 47,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.167
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.157
+        },
+        "right": {
+          "bpm": 98.9,
+          "quality": 0.135
+        }
+      }
+    },
+    {
+      "time_sec": 47,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.1211,
+      "consensus_bpm": 79.12167165555793,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.195
+        },
+        "left": {
+          "bpm": 49.45,
+          "quality": 0.171
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.124
+        }
+      }
+    },
+    {
+      "time_sec": 47,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.2246,
+      "consensus_bpm": 79.12167165555803,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.173
+        },
+        "left": {
+          "bpm": 49.45,
+          "quality": 0.118
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.145
+        }
+      }
+    },
+    {
+      "time_sec": 48,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5685,
+      "consensus_bpm": 79.12167165555803,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.18
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.125
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.159
+        }
+      }
+    },
+    {
+      "time_sec": 48,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.25,
+      "consensus_bpm": 79.12167165555793,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.224
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.113
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.158
+        }
+      }
+    },
+    {
+      "time_sec": 48,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.218
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.122
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.193
+        }
+      }
+    },
+    {
+      "time_sec": 49,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.25,
+      "consensus_bpm": 79.12167165555803,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.206
+        },
+        "left": {
+          "bpm": 49.45,
+          "quality": 0.129
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.155
+        }
+      }
+    },
+    {
+      "time_sec": 49,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_MISMATCH_WEAK_REAL",
+      "confidence": 0.2,
+      "consensus_bpm": null,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.15
+        },
+        "left": {
+          "bpm": 79.12,
+          "quality": 0.153
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.155
+        }
+      }
+    },
+    {
+      "time_sec": 49,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.586,
+      "consensus_bpm": 64.2863582201409,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.131
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.2
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.192
+        }
+      }
+    },
+    {
+      "time_sec": 50,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.7675,
+      "consensus_bpm": 69.23146269861329,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.159
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.212
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.172
+        }
+      }
+    },
+    {
+      "time_sec": 50,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5726,
+      "consensus_bpm": 74.17656717708566,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.171
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.181
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.204
+        }
+      }
+    },
+    {
+      "time_sec": 50,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.6137,
+      "consensus_bpm": 69.2314626986132,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.18
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.159
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.148
+        }
+      }
+    },
+    {
+      "time_sec": 51,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4467,
+      "consensus_bpm": 64.2863582201409,
+      "rois": {
+        "forehead": {
+          "bpm": 98.9,
+          "quality": 0.178
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.139
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.183
+        }
+      }
+    },
+    {
+      "time_sec": 51,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5329,
+      "consensus_bpm": 64.2863582201409,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.153
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.15
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.215
+        }
+      }
+    },
+    {
+      "time_sec": 51,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5687,
+      "consensus_bpm": 64.28635822014083,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.16
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.138
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.245
+        }
+      }
+    },
+    {
+      "time_sec": 52,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5782,
+      "consensus_bpm": 64.2863582201409,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.148
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.149
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.239
+        }
+      }
+    },
+    {
+      "time_sec": 52,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4386,
+      "consensus_bpm": 64.2863582201409,
+      "rois": {
+        "forehead": {
+          "bpm": 79.12,
+          "quality": 0.124
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.169
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.149
+        }
+      }
+    },
+    {
+      "time_sec": 52,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.1465,
+      "consensus_bpm": 59.34125374166845,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.137
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.129
+        },
+        "right": {
+          "bpm": 49.45,
+          "quality": 0.179
+        }
+      }
+    },
+    {
+      "time_sec": 53,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.25,
+      "consensus_bpm": 69.23146269861329,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.175
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.152
+        },
+        "right": {
+          "bpm": 49.45,
+          "quality": 0.159
+        }
+      }
+    },
+    {
+      "time_sec": 53,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.25,
+      "consensus_bpm": 69.23146269861329,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.169
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.156
+        },
+        "right": {
+          "bpm": 49.45,
+          "quality": 0.176
+        }
+      }
+    },
+    {
+      "time_sec": 53,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.25,
+      "consensus_bpm": 69.2314626986132,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.171
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.162
+        },
+        "right": {
+          "bpm": 49.45,
+          "quality": 0.166
+        }
+      }
+    },
+    {
+      "time_sec": 54,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4407,
+      "consensus_bpm": 74.17656717708566,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.178
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.153
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.166
+        }
+      }
+    },
+    {
+      "time_sec": 54,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.439,
+      "consensus_bpm": 74.17656717708566,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.183
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.153
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.165
+        }
+      }
+    },
+    {
+      "time_sec": 54,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4867,
+      "consensus_bpm": 74.17656717708556,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.207
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.181
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.162
+        }
+      }
+    },
+    {
+      "time_sec": 55,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4579,
+      "consensus_bpm": 64.2863582201409,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.162
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.174
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.154
+        }
+      }
+    },
+    {
+      "time_sec": 55,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4865,
+      "consensus_bpm": 64.2863582201409,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.205
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.191
+        },
+        "right": {
+          "bpm": 59.34,
+          "quality": 0.151
+        }
+      }
+    },
+    {
+      "time_sec": 55,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.25,
+      "consensus_bpm": 69.2314626986132,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.21
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.221
+        },
+        "right": {
+          "bpm": 49.45,
+          "quality": 0.179
+        }
+      }
+    },
+    {
+      "time_sec": 56,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.5117,
+      "consensus_bpm": 74.17656717708566,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.165
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.21
+        },
+        "right": {
+          "bpm": 79.12,
+          "quality": 0.145
+        }
+      }
+    },
+    {
+      "time_sec": 56,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "SINGLE_CHEEK_SIGNAL",
+      "confidence": 0.25,
+      "consensus_bpm": 69.23146269861329,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.165
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.221
+        },
+        "right": {
+          "bpm": 49.45,
+          "quality": 0.17
+        }
+      }
+    },
+    {
+      "time_sec": 56,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.4973,
+      "consensus_bpm": 64.2863582201409,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.192
+        },
+        "left": {
+          "bpm": 59.34,
+          "quality": 0.14
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.208
+        }
+      }
+    },
+    {
+      "time_sec": 57,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.7848,
+      "consensus_bpm": 69.23146269861329,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.259
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.182
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.21
+        }
+      }
+    },
+    {
+      "time_sec": 57,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.9149,
+      "consensus_bpm": 69.23146269861329,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.271
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.229
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.228
+        }
+      }
+    },
+    {
+      "time_sec": 57,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.8845,
+      "consensus_bpm": 69.23146269861329,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.207
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.202
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.24
+        }
+      }
+    },
+    {
+      "time_sec": 58,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.8703,
+      "consensus_bpm": 69.2314626986132,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.237
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.214
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.221
+        }
+      }
+    },
+    {
+      "time_sec": 58,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.9384,
+      "consensus_bpm": 69.23146269861329,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.22
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.207
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.262
+        }
+      }
+    },
+    {
+      "time_sec": 58,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.908,
+      "consensus_bpm": 69.23146269861329,
+      "rois": {
+        "forehead": {
+          "bpm": 69.23,
+          "quality": 0.205
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.206
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.248
+        }
+      }
+    },
+    {
+      "time_sec": 59,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.807,
+      "consensus_bpm": 69.2314626986132,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.205
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.195
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.208
+        }
+      }
+    },
+    {
+      "time_sec": 59,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.7506,
+      "consensus_bpm": 69.23146269861329,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.204
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.2
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.176
+        }
+      }
+    },
+    {
+      "time_sec": 59,
+      "raw_status": "Real",
+      "smoothed_status": "Real",
+      "reason": "CHEEK_CONSENSUS",
+      "confidence": 0.7252,
+      "consensus_bpm": 69.23146269861329,
+      "rois": {
+        "forehead": {
+          "bpm": 59.34,
+          "quality": 0.244
+        },
+        "left": {
+          "bpm": 69.23,
+          "quality": 0.181
+        },
+        "right": {
+          "bpm": 69.23,
+          "quality": 0.182
+        }
+      }
+    }
+  ]
+}

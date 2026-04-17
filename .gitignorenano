@@ -1,0 +1,41 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Env
+.env
+
+# Outputs
+outputs/
+uploads/
+
+# Logs
+*.log
+
+# OS
+.DS_Store# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Env
+.env
+
+# Outputs
+outputs/
+uploads/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
